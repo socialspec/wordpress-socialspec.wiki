@@ -29,7 +29,7 @@ add_filter( 'socialspec_documents', 'my_socialspec_documents_callback' );
 
 ## Files
 
-- [includes/class-socialspec.php:60](https://github.com/socialspec/wordpress-socialspec/blob/main/includes/class-socialspec.php#L60)
+- [includes/class-socialspec.php:63](https://github.com/socialspec/wordpress-socialspec/blob/main/includes/class-socialspec.php#L63)
 ```php
 \apply_filters(
 			'socialspec_documents',
